@@ -1,0 +1,145 @@
+engine,version,model,repeat,operation,samples,p50_ms,p95_ms,min_rows,max_rows
+postgres,17.12 (Homebrew),adjacency,1,insert,180,0.081875,0.137834,1,1
+postgres,17.12 (Homebrew),adjacency,1,move,20,0.098084,0.261625,1,1
+postgres,17.12 (Homebrew),adjacency,1,read large,900,0.212333,0.260667,256,517
+postgres,17.12 (Homebrew),adjacency,1,read small,900,0.061875,0.075208,21,23
+postgres,17.12 (Homebrew),nested sets,1,insert,180,52.912959,129.256042,23,21757
+postgres,17.12 (Homebrew),nested sets,1,move,20,30.539916,89.283667,858,19498
+postgres,17.12 (Homebrew),nested sets,1,read large,900,0.293375,1.242250,256,517
+postgres,17.12 (Homebrew),nested sets,1,read small,900,0.080000,0.200500,21,23
+postgres,17.12 (Homebrew),closure,1,insert,180,0.209375,0.378333,9,9
+postgres,17.12 (Homebrew),closure,1,move,20,2.292583,2.412083,680,680
+postgres,17.12 (Homebrew),closure,1,read large,900,0.830250,0.931917,256,517
+postgres,17.12 (Homebrew),closure,1,read small,900,0.078916,0.120250,21,23
+postgres,17.12 (Homebrew),nested sets,2,insert,180,55.582167,151.733083,23,21802
+postgres,17.12 (Homebrew),nested sets,2,move,20,27.013833,60.146000,1880,17780
+postgres,17.12 (Homebrew),nested sets,2,read large,900,0.278584,1.406834,171,515
+postgres,17.12 (Homebrew),nested sets,2,read small,900,0.079792,0.212708,21,23
+postgres,17.12 (Homebrew),closure,2,insert,180,0.242250,0.459083,9,9
+postgres,17.12 (Homebrew),closure,2,move,20,2.393709,5.765875,680,680
+postgres,17.12 (Homebrew),closure,2,read large,900,0.845875,0.935209,171,515
+postgres,17.12 (Homebrew),closure,2,read small,900,0.081375,0.128625,21,23
+postgres,17.12 (Homebrew),adjacency,2,insert,180,0.108750,0.215792,1,1
+postgres,17.12 (Homebrew),adjacency,2,move,20,0.123417,0.227667,1,1
+postgres,17.12 (Homebrew),adjacency,2,read large,900,0.230167,0.310083,171,515
+postgres,17.12 (Homebrew),adjacency,2,read small,900,0.073292,0.113250,21,23
+postgres,17.12 (Homebrew),closure,3,insert,180,0.233834,0.335500,9,9
+postgres,17.12 (Homebrew),closure,3,move,20,2.259750,2.673333,680,680
+postgres,17.12 (Homebrew),closure,3,read large,900,0.845458,0.933583,171,515
+postgres,17.12 (Homebrew),closure,3,read small,900,0.083292,0.130333,21,24
+postgres,17.12 (Homebrew),adjacency,3,insert,180,0.088750,0.134750,1,1
+postgres,17.12 (Homebrew),adjacency,3,move,20,0.105291,0.140542,1,1
+postgres,17.12 (Homebrew),adjacency,3,read large,900,0.218583,0.265792,171,515
+postgres,17.12 (Homebrew),adjacency,3,read small,900,0.063625,0.075916,21,24
+postgres,17.12 (Homebrew),nested sets,3,insert,180,55.595333,126.006667,103,21692
+postgres,17.12 (Homebrew),nested sets,3,move,20,29.872916,59.465334,683,19530
+postgres,17.12 (Homebrew),nested sets,3,read large,900,0.296792,1.384000,171,515
+postgres,17.12 (Homebrew),nested sets,3,read small,900,0.087042,0.219875,21,24
+postgres,17.12 (Homebrew),adjacency,all,insert,540,0.092666,0.172917,1,1
+postgres,17.12 (Homebrew),adjacency,all,move,60,0.109208,0.227667,1,1
+postgres,17.12 (Homebrew),adjacency,all,read large,2700,0.219375,0.286500,171,517
+postgres,17.12 (Homebrew),adjacency,all,read small,2700,0.064333,0.093375,21,24
+postgres,17.12 (Homebrew),nested sets,all,insert,540,55.524125,132.266791,23,21802
+postgres,17.12 (Homebrew),nested sets,all,move,60,29.521666,78.823416,683,19530
+postgres,17.12 (Homebrew),nested sets,all,read large,2700,0.291459,1.352250,171,517
+postgres,17.12 (Homebrew),nested sets,all,read small,2700,0.082208,0.210875,21,24
+postgres,17.12 (Homebrew),closure,all,insert,540,0.230541,0.392375,9,9
+postgres,17.12 (Homebrew),closure,all,move,60,2.315834,4.883500,680,680
+postgres,17.12 (Homebrew),closure,all,read large,2700,0.841541,0.933792,171,517
+postgres,17.12 (Homebrew),closure,all,read small,2700,0.080792,0.126334,21,24
+mysql,8.4.13,adjacency,1,insert,180,0.137667,0.321791,1,1
+mysql,8.4.13,adjacency,1,move,20,0.207125,0.374958,1,1
+mysql,8.4.13,adjacency,1,read large,900,0.503958,0.613750,256,517
+mysql,8.4.13,adjacency,1,read small,900,0.074583,0.095708,21,23
+mysql,8.4.13,nested sets,1,insert,180,80.228375,143.808417,23,21757
+mysql,8.4.13,nested sets,1,move,20,62.598666,124.631709,858,19498
+mysql,8.4.13,nested sets,1,read large,900,0.422666,0.639291,256,517
+mysql,8.4.13,nested sets,1,read small,900,0.088958,0.191291,21,23
+mysql,8.4.13,closure,1,insert,180,0.296709,0.450666,9,9
+mysql,8.4.13,closure,1,move,20,21.042750,22.290208,680,680
+mysql,8.4.13,closure,1,read large,900,0.360167,0.443208,256,517
+mysql,8.4.13,closure,1,read small,900,0.062542,0.092500,21,23
+mysql,8.4.13,nested sets,2,insert,180,76.243709,143.898333,23,21802
+mysql,8.4.13,nested sets,2,move,20,44.959250,106.395792,1880,17780
+mysql,8.4.13,nested sets,2,read large,900,0.405167,0.598125,171,515
+mysql,8.4.13,nested sets,2,read small,900,0.081375,0.174666,21,23
+mysql,8.4.13,closure,2,insert,180,0.290708,0.456250,9,9
+mysql,8.4.13,closure,2,move,20,21.460250,22.809959,680,680
+mysql,8.4.13,closure,2,read large,900,0.356250,0.471834,171,515
+mysql,8.4.13,closure,2,read small,900,0.062292,0.096416,21,23
+mysql,8.4.13,adjacency,2,insert,180,0.171375,0.280458,1,1
+mysql,8.4.13,adjacency,2,move,20,0.234625,0.394000,1,1
+mysql,8.4.13,adjacency,2,read large,900,0.518583,0.646834,171,515
+mysql,8.4.13,adjacency,2,read small,900,0.079084,0.100250,21,23
+mysql,8.4.13,closure,3,insert,180,0.275875,0.429084,9,9
+mysql,8.4.13,closure,3,move,20,21.962959,22.907042,680,680
+mysql,8.4.13,closure,3,read large,900,0.357583,0.444208,171,515
+mysql,8.4.13,closure,3,read small,900,0.060541,0.088583,21,24
+mysql,8.4.13,adjacency,3,insert,180,0.222625,0.319167,1,1
+mysql,8.4.13,adjacency,3,move,20,0.274333,0.377417,1,1
+mysql,8.4.13,adjacency,3,read large,900,0.552208,0.671750,171,515
+mysql,8.4.13,adjacency,3,read small,900,0.103375,0.129875,21,24
+mysql,8.4.13,nested sets,3,insert,180,79.765625,149.322916,103,21692
+mysql,8.4.13,nested sets,3,move,20,74.675083,139.129542,683,19530
+mysql,8.4.13,nested sets,3,read large,900,0.389791,0.622375,171,515
+mysql,8.4.13,nested sets,3,read small,900,0.079416,0.183167,21,24
+mysql,8.4.13,adjacency,all,insert,540,0.173792,0.319167,1,1
+mysql,8.4.13,adjacency,all,move,60,0.253000,0.394000,1,1
+mysql,8.4.13,adjacency,all,read large,2700,0.518583,0.644083,171,517
+mysql,8.4.13,adjacency,all,read small,2700,0.080959,0.120958,21,24
+mysql,8.4.13,nested sets,all,insert,540,79.867167,145.817958,23,21802
+mysql,8.4.13,nested sets,all,move,60,64.834541,136.050042,683,19530
+mysql,8.4.13,nested sets,all,read large,2700,0.403375,0.621417,171,517
+mysql,8.4.13,nested sets,all,read small,2700,0.082959,0.183167,21,24
+mysql,8.4.13,closure,all,insert,540,0.288917,0.450292,9,9
+mysql,8.4.13,closure,all,move,60,21.460250,22.809959,680,680
+mysql,8.4.13,closure,all,read large,2700,0.358042,0.449459,171,517
+mysql,8.4.13,closure,all,read small,2700,0.061750,0.092417,21,24
+sqlite,3.52.0,adjacency,1,insert,180,0.074125,0.110416,1,1
+sqlite,3.52.0,adjacency,1,move,20,0.075916,0.124791,1,1
+sqlite,3.52.0,adjacency,1,read large,900,0.177375,0.223292,256,517
+sqlite,3.52.0,adjacency,1,read small,900,0.018625,0.021625,21,23
+sqlite,3.52.0,nested sets,1,insert,180,9.967334,17.820625,23,21757
+sqlite,3.52.0,nested sets,1,move,20,8.301917,16.615917,858,19498
+sqlite,3.52.0,nested sets,1,read large,900,0.095916,0.121750,256,517
+sqlite,3.52.0,nested sets,1,read small,900,0.017125,0.029041,21,23
+sqlite,3.52.0,closure,1,insert,180,0.104666,0.157625,9,9
+sqlite,3.52.0,closure,1,move,20,1.774542,4.743250,680,680
+sqlite,3.52.0,closure,1,read large,900,0.112875,0.140500,256,517
+sqlite,3.52.0,closure,1,read small,900,0.017541,0.021250,21,23
+sqlite,3.52.0,nested sets,2,insert,180,10.365417,63.460625,23,21802
+sqlite,3.52.0,nested sets,2,move,20,8.510708,15.998708,1880,17780
+sqlite,3.52.0,nested sets,2,read large,900,0.095166,0.130042,171,515
+sqlite,3.52.0,nested sets,2,read small,900,0.016708,0.024584,21,23
+sqlite,3.52.0,closure,2,insert,180,0.107708,0.249041,9,9
+sqlite,3.52.0,closure,2,move,20,1.797084,2.222417,680,680
+sqlite,3.52.0,closure,2,read large,900,0.112833,0.140250,171,515
+sqlite,3.52.0,closure,2,read small,900,0.017208,0.021833,21,23
+sqlite,3.52.0,adjacency,2,insert,180,0.067875,0.106458,1,1
+sqlite,3.52.0,adjacency,2,move,20,0.070833,0.121833,1,1
+sqlite,3.52.0,adjacency,2,read large,900,0.173833,0.220625,171,515
+sqlite,3.52.0,adjacency,2,read small,900,0.016584,0.020458,21,23
+sqlite,3.52.0,closure,3,insert,180,0.114333,0.197125,9,9
+sqlite,3.52.0,closure,3,move,20,1.760458,2.108708,680,680
+sqlite,3.52.0,closure,3,read large,900,0.116750,0.147666,171,515
+sqlite,3.52.0,closure,3,read small,900,0.018375,0.024042,21,24
+sqlite,3.52.0,adjacency,3,insert,180,0.067500,0.104459,1,1
+sqlite,3.52.0,adjacency,3,move,20,0.065750,0.073542,1,1
+sqlite,3.52.0,adjacency,3,read large,900,0.174250,0.219792,171,515
+sqlite,3.52.0,adjacency,3,read small,900,0.015750,0.020458,21,24
+sqlite,3.52.0,nested sets,3,insert,180,8.779958,17.331125,103,21692
+sqlite,3.52.0,nested sets,3,move,20,8.269791,14.169167,683,19530
+sqlite,3.52.0,nested sets,3,read large,900,0.095250,0.122125,171,515
+sqlite,3.52.0,nested sets,3,read small,900,0.016833,0.026584,21,24
+sqlite,3.52.0,adjacency,all,insert,540,0.069583,0.107709,1,1
+sqlite,3.52.0,adjacency,all,move,60,0.071042,0.124791,1,1
+sqlite,3.52.0,adjacency,all,read large,2700,0.174958,0.220750,171,517
+sqlite,3.52.0,adjacency,all,read small,2700,0.017458,0.020958,21,24
+sqlite,3.52.0,nested sets,all,insert,540,9.712333,22.734917,23,21802
+sqlite,3.52.0,nested sets,all,move,60,8.337834,15.998708,683,19530
+sqlite,3.52.0,nested sets,all,read large,2700,0.095417,0.124667,171,517
+sqlite,3.52.0,nested sets,all,read small,2700,0.016917,0.026709,21,24
+sqlite,3.52.0,closure,all,insert,540,0.109209,0.197125,9,9
+sqlite,3.52.0,closure,all,move,60,1.789542,2.222417,680,680
+sqlite,3.52.0,closure,all,read large,2700,0.114125,0.142500,171,517
+sqlite,3.52.0,closure,all,read small,2700,0.017750,0.022541,21,24
